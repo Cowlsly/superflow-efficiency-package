@@ -1,6 +1,0 @@
-.github/workflows/cowlsly-brand-assets.yml
-LICENSE
-README.md
-START_HERE.md
-final_superflow_prompt.md
-superflow_companion.md
