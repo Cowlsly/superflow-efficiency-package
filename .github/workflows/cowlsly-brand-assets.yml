@@ -1,0 +1,13 @@
+name: cowlsly-brand-assets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/cowlsly-brand-assets.yml
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo probe
