@@ -1,15 +1,54 @@
-<!-- cowlsly-labs-animated-banner -->
-<p align="center"><img src="https://raw.githubusercontent.com/Cowlsly/cowlsly-labs-public-repository-template/e3b06c3a7e63e0aafdd38af2d8437fc05802a971/assets/branding/animations/cowlsly-labs-twin-dance.gif" width="280" alt="Cowlsly Labs — Marla and Ussylia dancing" /></p>
-<!-- /cowlsly-labs-animated-banner -->
+<p align="center">
+  <img src="brand/logos/master/cowlsly-labs-master-1024.png" alt="Cowlsly Labs" width="360">
+</p>
 
-# Cowlsly Labs | Superflow Efficiency Developer Package
+# Superflow Efficiency Package
 
-**Current alignment:** v7.2 developer workflow (documentation/method, NOT an activated automation).
+The developer workflow companion: one entry prompt plus reference material for faster, complete implementation work.
 
-Start with [START_HERE.md](START_HERE.md), then [superflow_companion.md](superflow_companion.md) and [final_superflow_prompt.md](final_superflow_prompt.md). Load existing project-specific skills and instructions only where relevant.
+**Status:** maintenance · **Version:** 7.2.0 · **Updated:** 2026-12-08
 
-The package preserves its original FREE app (no Shizuku) / PRIVATE PRO (Shizuku) separation, and adds v7.2 controls for execution budgets, checkpoint readback, concurrency, verified worker acceptance, frozen regression fixtures and complete documentation/change inventories. For unrelated tasks, follow the actual owner's scope instead of assuming the app assignment.
+## What it is
 
-**Related coordinator:** [Queen Bee Everloom Sovereign v7.2 candidate](https://github.com/Cowlsly/.-.10_Abilities-And-Knowledge_Developmental-Data_Repository/blob/root/master-mage-prompts/COWLSLY_LABS_QUEEN_BEE_EVERLOOM_SOVEREIGN_V7.2.md). This link is a reference, not an activation or permission to modify the existing hourly automation.
+A documentation and prompt package (v7.2 alignment): execution budgets, checkpoint readback, concurrency limits, verified worker acceptance, frozen regression fixtures and complete change inventories. Prefer root writes, finish features, record every change, update docs last.
+
+It is not an activated automation and it is not an app. The FREE / PRIVATE PRO (Shizuku) split it describes belongs to the app project it is used with.
+
+## Quick start
+
+**Prerequisites**
+
+- None to read; any text editor
+
+```bash
+git clone https://github.com/Cowlsly/superflow-efficiency-package.git
+cd superflow-efficiency-package
+ls
+```
+
+Read [START_HERE.md](START_HERE.md), then `superflow_companion.md` and `final_superflow_prompt.md`.
+
+## Project structure
+
+```text
+superflow-efficiency-package/
+  START_HERE.md                entry point
+  superflow_companion.md       companion file
+  final_superflow_prompt.md    the single entry prompt
+  brand/logos/                 21 canonical Cowlsly Labs logo files (see BRAND-NOTES.md)
+```
+
+## Security and permissions
+
+- **Data:** None; the repository holds prompt text only.
+- **Permissions:** None; nothing here runs on its own.
+- **Secrets:** Never committed — prompts must never contain keys, tokens or personal data.
+- **Reporting a vulnerability:** Open a private security advisory on this repository.
+
+## Licence
+
+No `LICENSE` file is present, so no licence is granted yet — add one before reuse outside Cowlsly Labs.
+
+---
 
 ©2026 Cowlsly Labs.
